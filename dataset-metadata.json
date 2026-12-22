@@ -1,0 +1,78 @@
+{
+  "title": "Expat and Government Forms Index",
+  "id": "leonvarga/expat-government-forms-index",
+  "subtitle": "631 multilingual expat, tax, and immigration PDF form guides (11 countries)",
+  "description": "A structured CC-BY-4.0 index of 631 public government, immigration, tax, residency, healthcare, and legal PDF form guides spanning 11 jurisdictions (US, DE, ES, JP, FR, NL, BR, CA, GB, IT, EU) and 14 languages. Each entry maps an official form code and issuing government authority to its bilingual box-by-box guide on https://formise.app/forms.\n\nSuitable for cross-lingual information retrieval, civic-tech assistants, multilingual document classification, and expat relocation tooling.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "expat",
+    "immigration",
+    "tax",
+    "government",
+    "multilingual",
+    "nlp",
+    "pdf",
+    "legal"
+  ],
+  "collaborators": [],
+  "data": [],
+  "resources": [
+    {
+      "path": "data/expat_forms.csv",
+      "description": "631 multilingual expat and government PDF form guides in RFC 4180 UTF-8 CSV format.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or jurisdiction name"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (or EU for Schengen)"
+          },
+          {
+            "name": "form_code",
+            "type": "string",
+            "description": "Official form identifier or designation"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Descriptive guide title in the target language"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Thematic or country-specific category"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "BCP-47 language code of the guide"
+          },
+          {
+            "name": "official_authority",
+            "type": "string",
+            "description": "Issuing agency, ministry, or statutory authority"
+          },
+          {
+            "name": "guide_url",
+            "type": "string",
+            "description": "Canonical public guide URL on https://formise.app/forms/..."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/expat_forms.jsonl",
+      "description": "Identical 631-record dataset in newline-delimited JSON (JSONL) format."
+    }
+  ]
+}
